@@ -35,7 +35,7 @@ Based on the dashboard visualizations:
 
 1.  **Clone the repository** to your local machine:
     ```bash
-    git clone <your-github-repo-url>
+    git clone https://github.com/UniyalVarun/data-jobs-survey-dashboard.git
     ```
 2.  **Prerequisites:** Ensure you have [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/) installed.
 3.  **Open the Dashboard:** Double-click the `final project.pbix` file to open it in Power BI Desktop.
