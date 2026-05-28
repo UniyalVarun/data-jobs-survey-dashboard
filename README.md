@@ -2,6 +2,8 @@
 
 Welcome to the **Data Professional Survey Breakdown** repository! This project features a comprehensive Power BI dashboard that analyzes survey data from data professionals worldwide, providing valuable insights into salaries, demographics, programming preferences, and job satisfaction.
 
+![Dashboard Preview](image_bc603c.png)
+
 ## 📝 Project Overview
 
 This dashboard visualizes the responses of **630 data professionals**, with an average age of **29.87 years**. It was built to explore trends in the data science and analytics industry, helping to answer questions like:
@@ -25,6 +27,7 @@ Based on the dashboard visualizations:
 
 * `final project.pbix`: The core Power BI desktop file containing the complete data model, power queries, and the interactive dashboard.
 * `image_7ba6ce.png`: A static screenshot preview of the finalized Power BI dashboard.
+* `image_bc603c.png`: The dashboard visual overview.
 * `README.md`: Project documentation and overview.
 
 ## 🛠️ Tools & Technologies Used
@@ -34,8 +37,8 @@ Based on the dashboard visualizations:
 ## 🚀 How to Run the Project
 
 1.  **Clone the repository** to your local machine:
-    ```bash
-    git clone https://github.com/UniyalVarun/data-jobs-survey-dashboard.git
+```bash
+    git clone [https://github.com/UniyalVarun/data-jobs-survey-dashboard.git](https://github.com/UniyalVarun/data-jobs-survey-dashboard.git)
     ```
 2.  **Prerequisites:** Ensure you have [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/) installed.
 3.  **Open the Dashboard:** Double-click the `final project.pbix` file to open it in Power BI Desktop.
